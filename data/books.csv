@@ -1,0 +1,16 @@
+book_id,title,author,genre,description,grade_min,grade_max
+B001,The Curious Garden,Peter Brown,환경/모험,"도시의 회색 지붕 위에서 발견한 작은 정원을 가꾸어 나가는 소년의 이야기",1,3
+B002,Charlotte's Web,E. B. White,우정/동물,"농장 돼지 윌버와 거미 샬롯의 따뜻한 우정 이야기",2,4
+B003,Matilda,Roald Dahl,성장/판타지,"뛰어난 지능을 가진 소녀 마틸다가 악당을 물리치는 통쾌한 모험",3,5
+B004,Wonder,R. J. Palacio,우정/가족,"얼굴이 다른 소년 어기의 용기와 주변 사람들의 성장을 그린 이야기",4,6
+B005,The Wild Robot,Peter Brown,SF/모험,"섬에 홀로 남겨진 로봇 로즈가 자연과 조화를 이루며 살아가는 이야기",3,5
+B006,The Giver,Lois Lowry,SF/철학,"모든 것이 통제된 사회에서 진짜 감정을 찾는 소년 조나스의 선택",6,8
+B007,The Outsiders,S. E. Hinton,성장/드라마,"서로 다른 배경의 청소년들이 겪는 우정과 갈등",7,9
+B008,Hidden Figures, Margot Lee Shetterly,논픽션/과학,"NASA에서 활약한 아프리카계 여성 수학자들의 숨겨진 이야기",7,9
+B009,The Lightning Thief,Rick Riordan,판타지/모험,"그리스 신화 속 영웅으로 거듭나는 소년 퍼시의 모험",4,6
+B010,Smile,Raina Telgemeier,그래픽노블/성장,"교정기를 끼게 된 소녀가 자신감을 되찾는 성장기",3,5
+B011,The Tale of Despereaux,Kate DiCamillo,모험/우정,"작은 쥐 데스페로의 용기 있는 모험담",2,4
+B012,Esperanza Rising,Pam Muñoz Ryan,역사/가족,"멕시코에서 미국으로 건너온 소녀의 희망과 성장 이야기",5,7
+B013,The Night Diary,Veera Hiranandani,역사/가족,"분할된 인도에서 가족을 지키려는 소녀의 여정",5,7
+B014,Refugee,Alan Gratz,역사/모험,"서로 다른 시대와 장소의 난민 세 아이가 보여주는 용기와 연대",6,9
+B015,The Science of Breakable Things,Tae Keller,과학/가족,"엄마를 도우려는 소녀 나탈리가 과학 대회에 도전하는 이야기",4,6
